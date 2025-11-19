@@ -1,0 +1,8 @@
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\bin\Debug\sema14.exe.config
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\bin\Debug\sema14.exe
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\bin\Debug\sema14.pdb
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\obj\Debug\sema14.csproj.AssemblyReference.cache
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\obj\Debug\sema14.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\obj\Debug\sema14.exe
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\obj\Debug\sema14.pdb
+C:\Users\UCLAB630\Desktop\3382\s12\sema14\sema14\obj\Debug\sema14.exe.config
